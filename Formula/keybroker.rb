@@ -28,7 +28,7 @@ class Keybroker < Formula
 
   def install
     bin.install "keybroker"
-  }
+  end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/keybroker version")
